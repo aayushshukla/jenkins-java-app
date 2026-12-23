@@ -4,29 +4,29 @@ pipeline
   {
      stages
        {
-         stage("Checkout"){
+         stage('Checkout'){
            steps {
-                   echo "Downloading the  resources from github "
+                   echo 'Downloading the  resources from github'
                    checkout scm
                }
          } 
-           stage("Check java"){
+           stage('Check java'){
            steps {
-                   sh "java --version"
-                   sh  "javac --version"
+                   sh 'java --version'
+                   sh  'javac --version'
                }
          }
-          stage("Compile java code"){
+          stage('Compile java code'){
            steps {
-                   echo " Compiling java  hello app"
-                   sh  "javac Hello.java"
+                   echo 'Compiling java  hello app'
+                   sh  'javac Hello.java'
                }
          }
 
-          stage("run java code"){
+          stage('run java code'){
            steps {
-                   echo " Executing java  hello app"
-                   sh  "java Hello"
+                   echo 'Executing java  hello app'
+                   sh  'java Hello'
                }
            }
          
